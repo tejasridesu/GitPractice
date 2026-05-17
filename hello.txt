@@ -1,4 +1,1 @@
-master version
-new line
-feature line
-master latest
+master latest rebase line
