@@ -3,4 +3,8 @@ new line
 feature line
 master latest
 feature line
+<<<<<<< HEAD
 master latest
+=======
+rebase linee
+>>>>>>> c63ce62 (rebase committ)
