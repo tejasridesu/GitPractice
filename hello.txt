@@ -3,3 +3,4 @@ new line
 feature line
 master latest
 feature line
+master latest
