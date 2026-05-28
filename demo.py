@@ -1,2 +1,2 @@
-timeout=60
+timeout=50
 
